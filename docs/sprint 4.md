@@ -47,3 +47,4 @@ Ik wenste dat ik eerst om advies vroeg om erachter te komen of de knop wel gaat 
 
 ### Conclusie
 
+Er gebeurde niet superveel tijdens de sprint, maar dit was ook de sprint waarbij de focus lag op het werkende krijgen van wat er al was en het misschien nog verbeteren wanneer er nog tijd was. En eindelijk heb ik het voor elkaar gekregen om iets te realiseren. Dat is me zeker ook gelukt en daar kan ik daadwerkelijk trots op zijn. Voor de gehele semester zelf, was het een halfjaar van vele up's en downs, van kappotte computer en het snel vinden van een vervanger tot het bedenken van ideeën en de ontwerp ervan en later toch nog iets gaan coderen en realiseren. Ik hoop dat deze sprint en semester een nieuwe inkijk heeft gegeven, niet alleen over hoe duister technologie kan zijn in onze maatschappij,  maar ook mezelf kan vinden, hoe nou wel en niet te werk ga, om zo chaos te voorkomen en orde te stellen in mijn werkwijze en werkhouding voor de komende 2 schooljaren.  
