@@ -33,7 +33,7 @@ De vorige keer dat ik erover sprak was de nieuwe behuizing uitgeprint maar was h
 1. meet de werkelijk afmetingen van de knop zelf: diameter knop, grootte van de onderkant en de lengte van de build zelf
 2. In fusion, klik op een van de vlakken van de body, vervolgens op press/pull en pas op die manier de grootte van de behuizing aan.
 
-<img width="200" alt="Description of the picture" src="images/Schermafbeelding 2026-12-15 225105.png" />
+<img width="450" alt="Description of the picture" src="images/Schermafbeelding 2026-12-15 225105.png" />
 
 3. Klik dan op create >> cylinder, selecteer de oppervlak, dan kies je de plek, waar je de gat wil hebben en sleep met je muis tot de grootte dat je wilt hebben.
 
