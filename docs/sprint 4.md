@@ -12,6 +12,10 @@ De vorige sprint was er een plan opgezet om de functionaliteit van de knop werke
 4. **De functies aangesloten op de gamepad.** In `conversation-flow.tsx` starten en stoppen stabiele callbacks het praten. Indrukken wordt alleen verwerkt als chatten mogelijk is en de robot niet nadenkt. Loslaten wordt altijd doorgegeven, zodat de opname ook stopt als de backend nog niet heeft gemeld dat hij luistert.
 5. **Een knop op het scherm toegevoegd.** Die gebruikt dezelfde start- en stopfuncties als de gamepad. Aanraken en vasthouden start het praten; loslaten, annuleren of de knop verlaten stopt het. Ook heb ik de instructieteksten aangepast en voorkomen dat lang indrukken op een touchscreen tekst selecteert of een contextmenu opent.
 
+<img width="400" alt="Description of the picture" src="images/Schermafbeelding 2026-12-16 233410.png" />
+<img width="400" alt="Description of the picture" src="images/Schermafbeelding 2026-12-16 233447.png" />
+<img width="400" alt="Description of the picture" src="images/Schermafbeelding 2026-12-16 233611.png" />
+
 Nadat ik mijn teamgenoot heb doorgegeven dat mijn code klaar was, gaf ik aan mijn teamgenoot door dat ik klaar was, zodat hij het kon checken en mergen met de dev branch. Met een kleine aanpassing na, was alles werkende, dat op de stappenplan staat beschreven.
 
 #### Wat ging goed?
@@ -28,7 +32,18 @@ De vorige keer dat ik erover sprak was de nieuwe behuizing uitgeprint maar was h
 
 1. meet de werkelijk afmetingen van de knop zelf: diameter knop, grootte van de onderkant en de lengte van de build zelf
 2. In fusion, klik op een van de vlakken van de body, vervolgens op press/pull en pas op die manier de grootte van de behuizing aan.
+
+<img width="200" alt="Description of the picture" src="images/Schermafbeelding 2026-12-15 225105.png" />
+
 3. Klik dan op create >> cylinder, selecteer de oppervlak, dan kies je de plek, waar je de gat wil hebben en sleep met je muis tot de grootte dat je wilt hebben.
+
+<img width="450" alt="Description of the picture" src="images/Schermafbeelding 2026-12-16 110613.png" />
+
+<img width="450" alt="Description of the picture" src="images/Schermafbeelding 2026-12-16 114023.png" />
+
+<img width="450" alt="Description of the picture" src="images/Schermafbeelding 2026-12-16 114045.png" />
+
+
 4. wanneer dat is gedaan klik je de dropdown menu waar join staat, en selecteer "Cut" om zo de gat groter te maken.
 
 Wanneer het gat groter is gemaakt heb ik de opening waar de USB connector in gaat vergroot, om zo makkelijker erbij te komen, wanneer we klaar zijn met onze build. DE stappen zijn ongeveer hetzelfde als met de opening, maar het moeilijkste hiervan is dat ik vaak te maken had met limieten, waardoor ik het niet met gemak naar voren kon schuiven. Ook heb ik de hoogte van de opening aangepast, om op die manier de andere opening met gemak te bereiken.
